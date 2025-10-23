@@ -4,6 +4,8 @@ import Home from "./pages/Home";
 import CreatePost from "./pages/CreatePost";
 import EditPost from "./pages/EditPost";
 import PostDetail from "./pages/PostDetail";
+import "./App.css";
+
 
 function App() {
   return (
