@@ -1,0 +1,235 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: #f8f9fa;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: all 0.3s ease;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+  transform: scale(1.1);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  margin: 1em;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.read-the-docs {
+  color: #666;
+  font-size: 0.9em;
+  margin-top: 2em;
+}
+
+/* Additional modern styles */
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+a {
+  color: #3498db;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #2980b9;
+}
+
+/* App layout */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.nav-links a {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  color: #1f2937;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  background: #2563eb22;
+  color: #1d4ed8;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary { background: #2563eb; color: white; }
+.btn-primary:hover { background: #1e40af; }
+.btn-danger { background: #dc2626; color: white; }
+.btn-ghost { background: transparent; border-color: #e5e7eb; }
+
+/* Card & grid */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.post-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.post-card:hover { transform: translateY(-6px); box-shadow: 0 12px 24px rgba(15,23,42,0.08); }
+
+.post-card img { width: 100%; height: 160px; object-fit: cover; display:block; }
+.post-card .post-body { padding: 0.9rem; text-align: left; }
+.post-card .post-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.35rem; color: #111827; }
+.post-card .post-meta { font-size: 0.85rem; color: #6b7280; margin-bottom: 0.5rem; }
+
+/* Utilities */
+.text-center { text-align: center; }
+.mt-1 { margin-top: .25rem; }
+.mt-2 { margin-top: .5rem; }
+.mb-2 { margin-bottom: .5rem; }
+.p-2 { padding: .5rem; }
+.rounded { border-radius: 6px; }
+
+/* Inputs & forms */
+.form-input, input[type="text"], textarea, select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  font-size: 0.95rem;
+  color: #111827;
+  box-shadow: inset 0 1px 0 rgba(16,24,40,0.02);
+}
+
+.form-input:focus, input[type="text"]:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.08);
+}
+
+/* Specific PostCard overrides (align with markup) */
+.border { border: 1px solid #e6edf3; }
+.rounded-lg { border-radius: 12px; }
+.shadow-md { box-shadow: 0 8px 20px rgba(2,6,23,0.06); }
+.w-full { width: 100%; }
+.h-40 { height: 160px; }
+.object-cover { object-fit: cover; }
+.p-4 { padding: 1rem; }
+.font-semibold { font-weight: 600; }
+.text-lg { font-size: 1.125rem; }
+.mb-2 { margin-bottom: 0.5rem; }
+.text-sm { font-size: 0.875rem; }
+.text-gray-500 { color: #6b7280; }
+.text-gray-700 { color: #374151; }
+
+/* Detail page */
+.max-w-3xl { max-width: 768px; margin: 0 auto; }
+.whitespace-pre-line { white-space: pre-line; }
+.gap-3 { gap: 0.75rem; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+.bg-yellow-400 { background: #fbbf24; }
+.bg-red-500 { background: #ef4444; }
+.text-white { color: white; }
+
+/* Common utility classes similar to Tailwind names used in components */
+.flex { display: flex; }
+.justify-between { justify-content: space-between; }
+.items-center { align-items: center; }
+.gap-3 { gap: 0.75rem; }
+.gap-4 { gap: 1rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-1 { margin-bottom: .25rem; }
+.rounded-md { border-radius: 8px; }
+.hover\:bg-blue-600:hover { background: #1d4ed8; }
+.text-blue-600 { color: #2563eb; }
+.text-red-500 { color: #ef4444; }
+.border { border: 1px solid #e6edf3; }
+
+/* Grid helpers + responsive columns (simple implementation) */
+.grid { display: grid; }
+.grid-cols-1 { grid-template-columns: repeat(1, 1fr); }
+.sm\:grid-cols-2 { grid-template-columns: repeat(1, 1fr); }
+.lg\:grid-cols-3 { grid-template-columns: repeat(1, 1fr); }
+
+@media (min-width: 640px) {
+  .sm\:grid-cols-2 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Container utility used in App.tsx */
+.container { max-width: 1200px; margin: 0 auto; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.p-4 { padding: 1rem; }
+
+
